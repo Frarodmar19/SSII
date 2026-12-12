@@ -1,0 +1,10 @@
+# Contexto de partida del Rol C — shell de privilegio limitado sobre 192.168.56.101
+# Obtenido tras el foothold distcc (ver escal_01_distcc_msf.log)
+id
+uid=1(daemon) gid=1(daemon) groups=1(daemon)
+whoami
+daemon
+hostname
+metasploitable
+uname -a
+Linux metasploitable 2.6.24-16-server #1 SMP Thu Apr 10 13:58:00 UTC 2008 i686 GNU/Linux

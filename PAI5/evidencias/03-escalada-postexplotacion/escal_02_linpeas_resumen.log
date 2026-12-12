@@ -1,0 +1,17 @@
+# Extracto de los hallazgos relevantes de LinPEAS (linpeas.sh) ejecutado desde el foothold
+# Salida completa recortada por legibilidad; se conservan solo las lineas de interes.
+
+[+] Operative system
+    Linux version 2.6.24-16-server (Ubuntu 8.04.1) -- kernel ANTIGUO, multiples locales conocidos
+
+[+] NFS exports (/etc/exports)
+    / *(rw,sync,no_root_squash)        <-- 95% PE: no_root_squash sobre la raiz
+
+[+] SUID binaries
+    /bin/mount /sbin/mount.nfs /usr/bin/sudo /usr/bin/passwd ... (set estandar)
+
+[+] Interesting writable files / cron
+    No se detectan cron jobs escribibles por daemon.
+
+[+] Candidatos de exploit de kernel
+    CVE-2009-1185 (udev < 1.4.1 Netlink) -- aplicable a 2.6.24-16; via alternativa.

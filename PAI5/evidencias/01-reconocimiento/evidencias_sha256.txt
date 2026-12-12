@@ -1,0 +1,9 @@
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /home/kali/PAI5-ST20-RolA/evidencias_sha256.txt
+495482077a3e16ad0343a212dabf792a2b1e538f0a4057d79306e913308b8dd6  /home/kali/PAI5-ST20-RolA/recon_00_entorno.txt
+1b000cd08c5e39d495693ced444064a8d31948256383d4fa2cd912b067594de5  /home/kali/PAI5-ST20-RolA/recon_01_hosts.txt
+d6182fc62b4bf2a25b2cf5868b11c8484196813ed80f7ec557df18e39c4d6ade  /home/kali/PAI5-ST20-RolA/recon_02_puertos.txt
+5cf4da191d7dea649e4030a3213760301757537d906a98f6d3a3f486f95bfb99  /home/kali/PAI5-ST20-RolA/recon_03_banner_http.txt
+f83b721748e790e49a31b97cbf5d11cd7aef816b658991a52cb5441b6a0c3a71  /home/kali/PAI5-ST20-RolA/vuln_01_ftp.txt
+9c6bf8caaff3081f29d5ca8baa754b33694ca7e6c88645cb5fc219a77b5480d3  /home/kali/PAI5-ST20-RolA/vuln_02_smb.txt
+893ddf1ed03ce661f692b692810402e6b33d782bd3cbebe4905adbdb1559091f  /home/kali/PAI5-ST20-RolA/vuln_03_web.txt
+353f8575be26228f54577e89190c1b38658b831d9af8acda9a0edfa1f9356fe3  /home/kali/PAI5-ST20-RolA/recon_03_pasivo.pcap

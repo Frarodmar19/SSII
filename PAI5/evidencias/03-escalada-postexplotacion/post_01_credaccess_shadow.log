@@ -1,0 +1,16 @@
+# Post-explotacion — acceso a material de credenciales (ya como root)
+# POLITICA DE EVIDENCIA: no se vuelca ningun hash ni contrasena en claro.
+# Se acredita unicamente la LECTURA del fichero y el numero de cuentas con hash.
+rootbash-3.2# ls -l /etc/shadow
+-rw-r----- 1 root shadow 1066 2010-04-16 03:35 /etc/shadow
+rootbash-3.2# wc -l /etc/shadow
+40 /etc/shadow
+rootbash-3.2# awk -F: '($2!="*"&&$2!="!"){print $1": [HASH_OMITIDO]"}' /etc/shadow
+root: [HASH_OMITIDO]
+sys: [HASH_OMITIDO]
+klog: [HASH_OMITIDO]
+msfadmin: [HASH_OMITIDO]
+postgres: [HASH_OMITIDO]
+user: [HASH_OMITIDO]
+service: [HASH_OMITIDO]
+# 7 cuentas con contrasena establecida (hashes omitidos de la evidencia).

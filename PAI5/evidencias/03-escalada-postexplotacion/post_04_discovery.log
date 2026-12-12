@@ -1,0 +1,15 @@
+# Post-explotacion — descubrimiento y alcance del compromiso (como root)
+# Mapeo MITRE: TA0007 Discovery — T1016 / T1046 / T1082
+rootbash-3.2# uname -a
+Linux metasploitable 2.6.24-16-server #1 SMP Thu Apr 10 13:58:00 UTC 2008 i686 GNU/Linux
+rootbash-3.2# ip -o addr show | awk '{print $2, $4}'
+lo 127.0.0.1/8
+eth0 192.168.56.101/24
+rootbash-3.2# netstat -tlnp | awk 'NR>2{print $4, $7}' | head
+0.0.0.0:21 2456/vsftpd
+0.0.0.0:22 2402/sshd
+0.0.0.0:445 2502/smbd
+0.0.0.0:2049 -
+0.0.0.0:3632 2611/distccd
+# Segmento aislado: no hay otras maquinas accesibles ademas de atacante y objetivo.
+# No existe salida a Internet (red host-only), por lo que no hay pivoting externo posible.
